@@ -1,0 +1,12 @@
+/target/
+/ScreenShot.exe
+/portable/
+*.pdb
+*.lnk
+.vs/
+.idea/
+.vscode/
+.env
+.env.*
+Thumbs.db
+Desktop.ini
